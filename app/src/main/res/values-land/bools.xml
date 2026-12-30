@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- In landscape hide the label prefixes to make rows compact -->
+    <bool name="stats_show_labels">false</bool>
+</resources>

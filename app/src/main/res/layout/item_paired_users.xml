@@ -1,0 +1,163 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:background="@drawable/premium_card"
+    android:padding="8dp"
+    android:layout_marginBottom="8dp">
+
+    <!-- Top User (Caller) -->
+    <LinearLayout
+        android:id="@+id/layout_top_user"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:padding="8dp"
+        android:gravity="center_vertical">
+        <!-- Replicating item_member.xml structure with _top suffix -->
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical">
+            <TextView
+                android:id="@+id/tv_member_phone_top"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textColor="@color/textColor"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:text="0123456789"/>
+            <TextView
+                android:id="@+id/tv_member_balance_top"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textColor="@color/colorPrimary"
+                android:textSize="11sp"
+                android:layout_marginTop="2dp"
+                android:visibility="gone"/>
+            <TextView
+                android:id="@+id/tv_member_status_top"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textColor="@color/colorPrimary"
+                android:textSize="11sp"
+                android:textStyle="italic"
+                android:layout_marginTop="2dp"
+                android:visibility="gone"/>
+        </LinearLayout>
+        <ImageButton
+            android:id="@+id/btn_member_warning_top"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:background="?android:attr/selectableItemBackgroundBorderless"
+            android:src="@android:drawable/stat_sys_warning"
+            android:layout_marginEnd="4dp"
+            android:contentDescription="Cảnh báo mất kết nối"
+            android:tint="#f44336"
+            android:visibility="gone"/>
+        <ImageButton
+            android:id="@+id/btn_member_edit_top"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:background="?android:attr/selectableItemBackgroundBorderless"
+            android:src="@drawable/ic_settings"
+            android:layout_marginEnd="4dp"
+            android:contentDescription="Sửa"
+            app:tint="@color/colorPrimary" />
+        <ImageButton
+            android:id="@+id/btn_remove_member_top"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:background="?android:attr/selectableItemBackgroundBorderless"
+            android:src="@drawable/ic_close"
+            android:contentDescription="Xóa"
+            app:tint="@color/error_red" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="left"
+        android:paddingLeft="30dp">
+        <ImageView
+            android:layout_width="34dp"
+            android:layout_height="34dp"
+            android:layout_marginStart="8dp"
+            android:src="@drawable/ic_swap_vert"
+            app:tint="@color/colorPrimary"
+            android:contentDescription="Paired" />
+    </LinearLayout>
+
+    <!-- Bottom User (Receiver) -->
+    <LinearLayout
+        android:id="@+id/layout_bottom_user"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:padding="8dp"
+        android:gravity="center_vertical">
+        <!-- Replicating item_member.xml structure with _bottom suffix -->
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical">
+            <TextView
+                android:id="@+id/tv_member_phone_bottom"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textColor="@color/textColor"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:text="0987654321"/>
+            <TextView
+                android:id="@+id/tv_member_balance_bottom"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textColor="@color/colorPrimary"
+                android:textSize="11sp"
+                android:layout_marginTop="2dp"
+                android:visibility="gone"/>
+            <TextView
+                android:id="@+id/tv_member_status_bottom"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textColor="@color/colorPrimary"
+                android:textSize="11sp"
+                android:textStyle="italic"
+                android:layout_marginTop="2dp"
+                android:visibility="gone"/>
+        </LinearLayout>
+        <ImageButton
+            android:id="@+id/btn_member_warning_bottom"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:background="?android:attr/selectableItemBackgroundBorderless"
+            android:src="@android:drawable/stat_sys_warning"
+            android:layout_marginEnd="4dp"
+            android:contentDescription="Cảnh báo mất kết nối"
+            android:tint="#f44336"
+            android:visibility="gone"/>
+        <ImageButton
+            android:id="@+id/btn_member_edit_bottom"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:background="?android:attr/selectableItemBackgroundBorderless"
+            android:src="@drawable/ic_settings"
+            android:layout_marginEnd="4dp"
+            android:contentDescription="Sửa"
+            app:tint="@color/colorPrimary" />
+        <ImageButton
+            android:id="@+id/btn_remove_member_bottom"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:background="?android:attr/selectableItemBackgroundBorderless"
+            android:src="@drawable/ic_close"
+            android:contentDescription="Xóa"
+            app:tint="@color/error_red" />
+    </LinearLayout>
+
+</LinearLayout>

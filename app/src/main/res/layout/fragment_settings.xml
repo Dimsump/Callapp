@@ -1,0 +1,188 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Cấu hình tài khoản"
+            android:textColor="@color/textColor"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="24dp"
+            android:gravity="center_horizontal"/>
+        <!-- Chế độ liên lạc -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:padding="12dp"
+            android:background="@drawable/premium_card"
+            android:layout_marginBottom="12dp">
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Chế độ liên lạc:"
+                android:textColor="@color/textColor"
+                android:textSize="14sp"
+                android:textStyle="bold"/>
+            <Spinner
+                android:id="@+id/spinner_user_call_mode"
+                android:layout_width="160dp"
+                android:layout_height="40dp"
+                android:background="@drawable/premium_input_bg"
+                android:padding="4dp"/>
+        </LinearLayout>
+        <!-- Delay ngắt máy -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:padding="12dp"
+            android:background="@drawable/premium_card"
+            android:layout_marginBottom="12dp">
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Delay ngắt máy (giây):"
+                android:textColor="@color/textColor"
+                android:textSize="14sp"
+                android:textStyle="bold"/>
+            <EditText
+                android:id="@+id/edit_hangup_delay"
+                android:layout_width="80dp"
+                android:layout_height="40dp"
+                android:background="@drawable/premium_input_bg"
+                android:gravity="center"
+                android:inputType="number"
+                android:text="5"
+                android:textColor="@color/textColor"/>
+        </LinearLayout>
+        <!-- Checkbox 'Ngẫu nhiên' được tách xuống dưới Delay gọi lại -->
+        <!-- Delay gọi lại -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:padding="12dp"
+            android:background="@drawable/premium_card"
+            android:layout_marginBottom="12dp">
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Delay gọi lại (giây):"
+                android:textColor="@color/textColor"
+                android:textSize="14sp"
+                android:textStyle="bold"/>
+            <EditText
+                android:id="@+id/edit_recall_delay"
+                android:layout_width="80dp"
+                android:layout_height="40dp"
+                android:background="@drawable/premium_input_bg"
+                android:gravity="center"
+                android:inputType="number"
+                android:text="5"
+                android:textColor="@color/textColor"/>
+        </LinearLayout>
+        <!-- Checkbox ngẫu nhiên (bật => hiển thị 2 trường Max) -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:padding="12dp"
+            android:background="@drawable/premium_card"
+            android:layout_marginBottom="12dp">
+            <CheckBox
+                android:id="@+id/chk_randomize_delays"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Ngẫu nhiên"
+                android:checked="false"/>
+        </LinearLayout>
+        <!-- Max fields (ẩn mặc định, hiển thị khi checkbox bật) -->
+        <LinearLayout
+            android:id="@+id/layout_max_hangup"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:padding="12dp"
+            android:background="@drawable/premium_card"
+            android:layout_marginBottom="12dp"
+            android:visibility="gone">
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Thời gian delay ngắt máy chậm nhất (giây):"
+                android:textColor="@color/textColor"
+                android:textSize="14sp"
+                android:textStyle="bold"/>
+            <EditText
+                android:id="@+id/edit_max_hangup_delay"
+                android:layout_width="80dp"
+                android:layout_height="40dp"
+                android:background="@drawable/premium_input_bg"
+                android:gravity="center"
+                android:inputType="number"
+                android:textColor="@color/textColor"/>
+        </LinearLayout>
+        <LinearLayout
+            android:id="@+id/layout_max_recall"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:padding="12dp"
+            android:background="@drawable/premium_card"
+            android:layout_marginBottom="24dp"
+            android:visibility="gone">
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Thời gian delay gọi lại chậm nhất (giây):"
+                android:textColor="@color/textColor"
+                android:textSize="14sp"
+                android:textStyle="bold"/>
+            <EditText
+                android:id="@+id/edit_max_recall_delay"
+                android:layout_width="80dp"
+                android:layout_height="40dp"
+                android:background="@drawable/premium_input_bg"
+                android:gravity="center"
+                android:inputType="number"
+                android:textColor="@color/textColor"/>
+        </LinearLayout>
+
+        <CheckBox
+            android:id="@+id/chk_always_pair_zero_balance"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Luôn ghép cặp khi tài khoản 0 đồng"
+            android:textColor="@android:color/black"
+            android:layout_marginBottom="16dp" />
+
+        <Button
+            android:id="@+id/btn_save_settings"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:background="@drawable/premium_button"
+            android:text="Cập nhật cấu hình"
+            android:textColor="@color/white"
+            android:textAllCaps="false"
+            android:layout_marginTop="12dp"/>
+    </LinearLayout>
+</ScrollView>

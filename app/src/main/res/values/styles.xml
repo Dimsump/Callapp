@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Base application theme. -->
+    <style name="Theme.Premium" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <!-- Primary brand color. -->
+        <item name="colorPrimary">@color/colorPrimary</item>
+        <item name="colorPrimaryDark">@color/colorPrimaryDark</item>
+        <item name="colorAccent">@color/colorAccent</item>
+
+        <!-- Status bar color. -->
+        <item name="android:statusBarColor">@color/bg_gradient_start</item>
+        <item name="android:windowLightStatusBar">true</item>
+        
+        <!-- Window background -->
+        <item name="android:windowBackground">@drawable/premium_bg</item>
+        <item name="android:colorBackground">@color/colorBackground</item>
+        <item name="android:textColor">@color/textColor</item>
+        
+        <!-- Drawer toggle color -->
+        <item name="drawerArrowStyle">@style/DrawerArrowStyle</item>
+    </style>
+
+    <style name="DrawerArrowStyle" parent="Widget.AppCompat.DrawerArrowToggle">
+        <item name="color">@android:color/black</item>
+    </style>
+
+    <style name="AdminDrawerTheme" parent="Theme.MaterialComponents.Light">
+        <item name="android:textColorSecondary">@android:color/black</item>
+        <item name="colorControlNormal">@android:color/black</item>
+    </style>
+
+    <style name="ToolbarTheme" parent="ThemeOverlay.MaterialComponents.Light">
+        <item name="colorControlNormal">@android:color/black</item>
+    </style>
+
+    <!-- Support legacy theme name if needed by AndroidManifest or other configs -->
+    <style name="Theme.Glass" parent="Theme.Premium" />
+
+    <!-- Base Premium Widget -->
+    <style name="Widget.Premium" />
+
+    <style name="Widget.Premium.Button">
+        <item name="android:background">@drawable/premium_button</item>
+        <item name="android:textColor">@color/white</item>
+        <item name="android:padding">12dp</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <!-- Legacy compatibility styles -->
+    <style name="Widget.Glass.Button" parent="Widget.Premium.Button" />
+    <style name="Widget.Glass" parent="Widget.Premium.Button" />
+    <style name="Widget" />
+
+</resources>

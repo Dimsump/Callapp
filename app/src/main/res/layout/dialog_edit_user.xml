@@ -1,0 +1,176 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <TextView
+            android:id="@+id/dialog_title"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Chỉnh sửa người dùng"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:textColor="@color/textColor"
+            android:gravity="center"
+            android:paddingBottom="20dp" />
+
+        <TextView
+            android:id="@+id/dialog_phone"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="SĐT: 0123456789"
+            android:textSize="16sp"
+            android:textColor="@color/textColorSecondary"
+            android:gravity="center"
+            android:paddingBottom="24dp" />
+
+        <!-- Hangup Delay -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Thời gian gác máy (giây):"
+            android:textColor="@color/textColor"
+            android:paddingBottom="8dp" />
+
+        <EditText
+            android:id="@+id/edit_hangup_delay"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Ví dụ: 5"
+            android:inputType="number"
+            android:padding="12dp"
+            android:background="@drawable/premium_input_bg"
+            android:layout_marginBottom="16dp" />
+
+        <!-- Recall Delay -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Thời gian gọi lại (giây):"
+            android:textColor="@color/textColor"
+            android:paddingBottom="8dp" />
+
+        <EditText
+            android:id="@+id/edit_recall_delay"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Ví dụ: 10"
+            android:inputType="number"
+            android:padding="12dp"
+            android:background="@drawable/premium_input_bg"
+            android:layout_marginBottom="16dp" />
+
+        <!-- Randomize Section -->
+        <CheckBox
+            android:id="@+id/chk_randomize"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Sử dụng thời gian ngẫu nhiên"
+            android:paddingBottom="12dp" />
+
+        <LinearLayout
+            android:id="@+id/layout_random_limits"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:visibility="gone">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Gác máy tối đa (s):"
+                android:textColor="@color/textColor"
+                android:paddingBottom="8dp" />
+
+            <EditText
+                android:id="@+id/edit_max_hangup"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:inputType="number"
+                android:padding="12dp"
+                android:background="@drawable/premium_input_bg"
+                android:layout_marginBottom="12dp" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Gọi lại tối đa (s):"
+                android:textColor="@color/textColor"
+                android:paddingBottom="8dp" />
+
+            <EditText
+                android:id="@+id/edit_max_recall"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:inputType="number"
+                android:padding="12dp"
+                android:background="@drawable/premium_input_bg"
+                android:layout_marginBottom="16dp" />
+        </LinearLayout>
+
+        <!-- Call Mode Section -->
+        <LinearLayout
+            android:id="@+id/layout_call_mode"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:layout_marginBottom="24dp">
+            
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Chế độ liên lạc:"
+                android:textColor="@color/textColor"
+                android:paddingBottom="8dp" />
+
+            <Spinner
+                android:id="@+id/spinner_call_mode"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:minHeight="48dp"
+                android:background="@drawable/premium_input_bg" />
+        </LinearLayout>
+
+        <CheckBox
+            android:id="@+id/chk_always_pair_zero_balance"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Luôn ghép cặp khi tài khoản 0 đồng"
+            android:layout_marginBottom="16dp" />
+
+        <!-- Buttons -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="end">
+
+            <Button
+                android:id="@+id/btn_cancel"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Hủy"
+                android:textAllCaps="false"
+                style="?android:attr/borderlessButtonStyle"
+                android:textColor="@color/textColorSecondary"
+                android:layout_marginEnd="12dp"/>
+
+            <Button
+                android:id="@+id/btn_save"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Lưu thay đổi"
+                android:textAllCaps="false"
+                android:background="@drawable/premium_button"
+                xmlns:app="http://schemas.android.com/apk/res-auto"
+                app:backgroundTint="@null"
+                android:textColor="@android:color/white" />
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>

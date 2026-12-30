@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginHorizontal="8dp"
+    android:layout_marginVertical="6dp"
+    app:cardCornerRadius="14dp"
+    app:cardElevation="4dp"
+    app:cardBackgroundColor="#EFF6FF"
+    app:strokeColor="#BFDBFE"
+    app:strokeWidth="1dp">
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:padding="14dp"
+        android:gravity="center_vertical">
+        <!-- Circular countdown badge -->
+        <FrameLayout
+            android:layout_width="52dp"
+            android:layout_height="52dp"
+            android:layout_marginEnd="14dp">
+            <ProgressBar
+                android:layout_width="52dp"
+                android:layout_height="52dp"
+                android:indeterminate="true"
+                android:layout_gravity="center"
+                android:scaleX="1.1"
+                android:scaleY="1.1"
+                android:progressTint="#0077ff"
+                android:indeterminateTint="#0077ff"/>
+            <TextView
+                android:id="@+id/tv_countdown"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:gravity="center"
+                android:text="15"
+                android:textColor="#0077ff"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:background="@drawable/bg_countdown_circle"/>
+        </FrameLayout>
+        <!-- Text info -->
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical">
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Đang kiểm tra kết nối &amp; số dư..."
+                android:textStyle="bold"
+                android:textColor="#1E40AF"
+                android:textSize="13sp" />
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Sau 15 giây sẽ tự động bật nếu đủ thiết bị"
+                android:textColor="#3B82F6"
+                android:textSize="11sp"
+                android:layout_marginTop="2dp"/>
+        </LinearLayout>
+        <!-- Close button -->
+        <ImageView
+            android:id="@+id/btn_close_card"
+            android:layout_width="32dp"
+            android:layout_height="32dp"
+            android:padding="6dp"
+            android:src="@drawable/ic_close"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            app:tint="#3B82F6"
+            android:contentDescription="Đóng" />
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>

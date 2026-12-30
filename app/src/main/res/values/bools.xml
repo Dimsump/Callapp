@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Show labels like "Bắt đầu:" in portrait; disabled in landscape variant -->
+    <bool name="stats_show_labels">true</bool>
+</resources>

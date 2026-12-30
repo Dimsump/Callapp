@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">CallApp</string>
+    <string name="accessibility_service_description">Automatically answers and hangs up calls for peer-to-peer communication.</string>
+    <string name="navigation_drawer_open">Mở menu điều hướng</string>
+    <string name="navigation_drawer_close">Đóng menu điều hướng</string>
+    <!-- Update strings -->
+    <string name="update_available">Có bản cập nhật mới!</string>
+    <string name="update_version_info">v%1$s → v%2$s</string>
+    <string name="update_release_notes">Ghi chú cập nhật:</string>
+    <string name="update_no_notes">Không có ghi chú cập nhật</string>
+    <string name="update_downloading">Đang tải xuống...</string>
+    <string name="update_download_complete">Tải xuống hoàn tất!</string>
+    <string name="update_download_failed">Tải thất bại: %1$s</string>
+    <string name="update_btn_later">Để sau</string>
+    <string name="update_btn_update">Cập nhật</string>
+    <string name="update_btn_install">Cài đặt ngay</string>
+    <string name="update_install_permission">Vui lòng cấp quyền cài đặt từ nguồn không xác định</string>
+    <!-- Background and battery prompt -->
+    <string name="title_background_battery">Cho phép chạy nền &amp; không tối ưu hóa pin</string>
+    <string name="msg_background_battery">Để ứng dụng hoạt động ổn định (tự động ghép đôi, bắt cuộc gọi...), vui lòng cho phép ứng dụng chạy trong nền và tắt tối ưu hóa pin. Mở Cài đặt để bật các tùy chọn này?</string>
+    <string name="open_settings">Mở Cài đặt</string>
+    <string name="skip">Bỏ qua</string>
+</resources>

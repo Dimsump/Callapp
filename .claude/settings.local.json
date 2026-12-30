@@ -1,0 +1,20 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:docs.turso.tech)",
+      "Bash(del \"C:\\\\Users\\\\admin\\\\AndroidStudioProjects\\\\call\\\\app\\\\src\\\\main\\\\java\\\\com\\\\example\\\\call\\\\cache\\\\FirestoreCache.kt\")",
+      "Bash(del \"C:\\\\Users\\\\admin\\\\AndroidStudioProjects\\\\call\\\\app\\\\src\\\\main\\\\java\\\\com\\\\example\\\\call\\\\SupabaseManager.kt\")",
+      "Bash(del \"C:\\\\Users\\\\admin\\\\AndroidStudioProjects\\\\call\\\\app\\\\src\\\\main\\\\java\\\\com\\\\example\\\\call\\\\repository\\\\UserRepository.kt\")",
+      "Bash(del \"C:\\\\Users\\\\admin\\\\AndroidStudioProjects\\\\call\\\\app\\\\src\\\\main\\\\java\\\\com\\\\example\\\\call\\\\repository\\\\SignalRepository.kt\")",
+      "Bash(del \"C:\\\\Users\\\\admin\\\\AndroidStudioProjects\\\\call\\\\app\\\\src\\\\main\\\\java\\\\com\\\\example\\\\call\\\\repository\\\\GroupRepository.kt\")",
+      "Bash(del \"C:\\\\Users\\\\admin\\\\AndroidStudioProjects\\\\call\\\\app\\\\src\\\\main\\\\java\\\\com\\\\example\\\\call\\\\repository\\\\SettingsRepository.kt\")",
+      "Bash(del \"C:\\\\Users\\\\admin\\\\AndroidStudioProjects\\\\call\\\\app\\\\src\\\\main\\\\java\\\\com\\\\example\\\\call\\\\repository\\\\StatsRepository.kt\")",
+      "Bash(del \"C:\\\\Users\\\\admin\\\\AndroidStudioProjects\\\\call\\\\app\\\\src\\\\main\\\\java\\\\com\\\\example\\\\call\\\\repository\\\\SupabaseUserRepository.kt\")",
+      "Bash(del \"C:\\\\Users\\\\admin\\\\AndroidStudioProjects\\\\call\\\\app\\\\src\\\\main\\\\java\\\\com\\\\example\\\\call\\\\repository\\\\SupabaseSignalRepository.kt\")",
+      "Bash(del \"C:\\\\Users\\\\admin\\\\AndroidStudioProjects\\\\call\\\\app\\\\src\\\\main\\\\java\\\\com\\\\example\\\\call\\\\repository\\\\SupabaseGroupRepository.kt\")",
+      "Bash(del \"C:\\\\Users\\\\admin\\\\AndroidStudioProjects\\\\call\\\\app\\\\src\\\\main\\\\java\\\\com\\\\example\\\\call\\\\repository\\\\SupabaseSettingsRepository.kt\")",
+      "Bash(del \"C:\\\\Users\\\\admin\\\\AndroidStudioProjects\\\\call\\\\app\\\\src\\\\main\\\\java\\\\com\\\\example\\\\call\\\\repository\\\\SupabaseStatsRepository.kt\")",
+      "Bash(del \"C:\\\\Users\\\\admin\\\\AndroidStudioProjects\\\\call\\\\app\\\\src\\\\main\\\\java\\\\com\\\\example\\\\call\\\\repository\\\\DualUserRepository.kt\")"
+    ]
+  }
+}

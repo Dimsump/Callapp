@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<HorizontalScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="8dp"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:padding="8dp"
+        android:background="@drawable/premium_card">
+
+        <TextView
+            android:id="@+id/tv_stat_stt"
+            android:layout_width="40dp"
+            android:layout_height="wrap_content"
+            android:textColor="@color/textColor"
+            android:textStyle="bold"
+            android:textSize="12sp" />
+
+        <TextView
+            android:id="@+id/tv_stat_from"
+            android:layout_width="120dp"
+            android:layout_height="wrap_content"
+            android:textColor="@color/textColor"
+            android:ellipsize="end"
+            android:maxLines="1"
+            android:textSize="12sp"
+            android:paddingStart="8dp" />
+
+        <TextView
+            android:id="@+id/tv_stat_to"
+            android:layout_width="120dp"
+            android:layout_height="wrap_content"
+            android:textColor="@color/textColor"
+            android:ellipsize="end"
+            android:maxLines="1"
+            android:textSize="12sp"
+            android:gravity="end"
+            android:textAlignment="viewEnd"
+            android:paddingStart="8dp" />
+
+        <TextView
+            android:id="@+id/tv_stat_start"
+            android:layout_width="220dp"
+            android:layout_height="wrap_content"
+            android:textColor="@color/textColorSecondary"
+            android:textSize="12sp"
+            android:gravity="end"
+            android:textAlignment="viewEnd"
+            android:maxLines="1"
+            android:ellipsize="end" />
+
+        <TextView
+            android:id="@+id/tv_stat_end"
+            android:layout_width="220dp"
+            android:layout_height="wrap_content"
+            android:textColor="@color/textColorSecondary"
+            android:textSize="12sp"
+            android:gravity="end"
+            android:textAlignment="viewEnd"
+            android:maxLines="1"
+            android:ellipsize="end" />
+
+        <TextView
+            android:id="@+id/tv_stat_duration"
+            android:layout_width="80dp"
+            android:layout_height="wrap_content"
+            android:textColor="@color/textColorSecondary"
+            android:textSize="12sp"
+            android:gravity="end"
+            android:textAlignment="viewEnd" />
+
+    </LinearLayout>
+
+</HorizontalScrollView>
